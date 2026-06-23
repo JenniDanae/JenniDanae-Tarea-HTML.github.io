@@ -1,0 +1,175 @@
+/* Selecciona todos los elementos del documento */
+* {
+    margin: 0;                   /* Elimina el espacio exterior por defecto */
+    padding: 0;                  /* Elimina el espacio interior por defecto */
+}
+
+/* Estilos para el contenedor principal de la navegación */
+.navbar {
+    display: flex;               /* Activa el modo de caja flexible para alinear hijos */
+    justify-content: space-between; /* Empuja el logo a la izquierda y los links a la derecha */
+    align-items: center;         /* Centra verticalmente el logo y los links */
+    background-color: #2B5078;   /* Define el color de fondo (azul oscuro) */
+    padding: 15px 5%;            /* Espacio interno: 15px arriba/abajo y 5% a los lados */
+    color: white;                /* Color de texto blanco para el logo */
+}
+
+/* Estilos para el texto del logo */
+.logo {
+    width:150px;
+}
+
+/* Estilos para la lista (ul) que contiene los enlaces */
+.nav-links {
+    display: flex;               /* Hace que los elementos li se pongan uno al lado del otro */
+    list-style: none;            /* Quita los puntos negros (viñetas) de la lista */
+}
+
+/* Estilos para cada item de la lista (li) */
+.nav-links li {
+    padding: 0 15px;             /* Crea una separación horizontal entre cada enlace */
+}
+
+/* Estilos para los enlaces (etiquetas <a>) */
+.nav-links a {
+    text-decoration: none;       /* Quita el subrayado azul clásico de los links */
+    color: white;                /* Color de texto blanco */
+    font-size: 1rem;             /* Tamaño de letra estándar */
+    transition: all 0.3s ease;   /* Hace que los cambios (como el color) sean suaves */
+}
+
+/* Estado cuando el mouse pasa por encima del enlace (hover) */
+.nav-links a:hover {
+    color: #3498db;              /* Cambia el color a un azul claro al pasar el cursor */
+}
+/* imagen de fondo en el main */
+
+main {
+	background-image:url("png/fachada epo.png") ;
+	height: 400px;
+	background-position-x: center;
+	background-position-y: center;
+	background-size:cover ;
+	text-align: center;
+	position: relative;	
+	
+}
+
+.main2{
+	background-image:url("png/nosotros.png") ;
+	height: 400px;
+	background-position-x:center ;
+	background-position-y: center;
+	background-size:cover ;
+	text-align: center;
+	position: relative;	
+}
+.main3{
+	background-image:url("png/contactanos.png") ;
+	height: 400px;
+	background-position-x:center ;
+	background-position-y: center;
+	background-size:cover ;
+	text-align: center;
+	position: relative;	
+}
+
+h1{
+	position: absolute;
+	bottom: 20px;
+	background: rgba(0,0,0,0.6);
+	color: white;
+	padding: 12px;
+	border-radius: 12px;
+	left: 50%;
+	transform: translatex(-50%);
+}
+
+section{
+	padding: 20px;
+	background-color: gray;
+	color: white;
+	text-align: center;
+}
+.contenido{
+	background-color: lightskyblue;
+}
+.contenido2{
+	background-color: white;
+}
+.c2{
+	color: gray;
+}
+
+footer{
+	background-color: black;
+	color: white;
+	text-align: center;
+	padding: 30px;
+}
+/* Página calculadora */
+/* ===== Página Calculadora ===== */
+
+.main4{
+	background-image:url("png/fachada epo.png");
+	height:700px;
+	background-position:center;
+	background-size:cover;
+	text-align:center;
+	padding-top:50px;
+}
+
+.main4 h1{
+	position:static;
+	display:inline-block;
+	background:rgba(0,0,0,0.6);
+	color:white;
+	padding:15px;
+	border-radius:10px;
+	margin-bottom:30px;
+	transform:none;
+}
+
+.calculadora{
+	width:400px;
+	margin:30px auto;
+	padding:30px;
+	background-color:white;
+	border-radius:15px;
+	box-shadow:0px 0px 20px rgba(0,0,0,0.3);
+}
+
+.calculadora h2{
+	color:#2B5078;
+	margin-bottom:20px;
+}
+
+.calculadora input{
+	width:90%;
+	padding:12px;
+	margin:10px;
+	border:1px solid #ccc;
+	border-radius:8px;
+	font-size:16px;
+}
+
+.calculadora button{
+	background-color:#2B5078;
+	color:white;
+	padding:12px 20px;
+	border:none;
+	border-radius:8px;
+	font-size:16px;
+	cursor:pointer;
+}
+
+.calculadora button:hover{
+	background-color:#3498db;
+}
+
+#resultado{
+	color:#2B5078;
+	margin-top:20px;
+	font-size:24px;
+	font-weight:bold;
+}
